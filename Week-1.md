@@ -15,5 +15,6 @@ Because I in my JS im creating a lot of HTML elements i only use html for the he
 
 Then by then end of the week I was left with my design, working JS loading in my API, making the elements responsive and even adding a extra options of generating a random quote.
 
+![Desgin so far week 1](https://github.com/Fabienne02/Quotes/blob/main/assets/design-week1(2).jpg)
 ![Design so far week 1](./assets/design-week1.jpg)
 ![Design so far week 1](./assets/design-week1(2).jpg)
