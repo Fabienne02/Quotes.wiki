@@ -1,0 +1,2 @@
+- [Week 1](https://github.com/Fabienne02/Quotes/wiki/Progress-week-1)
+- [Week 2](https://github.com/Fabienne02/Quotes/wiki/Progress-week-2)
