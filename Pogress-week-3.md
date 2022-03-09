@@ -9,30 +9,30 @@ behulpzaam voor het begin.
 Toen heb ik samen met een klas genootje mijn code compleet omgezet, Mijn  XMLHttpRequest veranderd naar Fetch URL.
 En heb terwijl ik mijn code herschreef in modules een router API mee genomen voor de hashroutes.
 
-``export function handleRoutes() {``
-    ``routie(``
-      ``{``
-      ``'': () => {``
-        ``displayLoading()``
-        ``getData()``
-        ``.then(response => {``
-          ``renderGetData(response)``
-          ``hideLoading()``
-        ``}).catch(error => showError(error))``
-        ``},``
-        ``'random': () => {``
-          ``displayLoading()``
-          ``getData()``
-          ``.then(response => {``
-            ``renderRandomQuote(response)``
-            ``renderGetData(response)``
-            ``hideLoading()``
-          ``})``
-        ``}``
+`export function handleRoutes() {`
+    `routie(`
+      `{`
+      `'': () => {`
+        `displayLoading()`
+        `getData()`
+        `.then(response => {`
+          `renderGetData(response)`
+          `hideLoading()`
+        `}).catch(error => showError(error))`
+        `},`
+        `'random': () => {`
+          `displayLoading()`
+          `getData()`
+          `.then(response => {`
+            `renderRandomQuote(response)`
+            `renderGetData(response)`
+            `hideLoading()`
+          `})`
+        `}`
 
 
-    ``}) ``
-``}``
+    `}) `
+`}`
 
 Hierbij bestaat mijn JS uit de volgende modules:
 - app.js = een verwijzing naar de router.js
